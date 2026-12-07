@@ -58,6 +58,7 @@ int pow_mod(__int128 a, int b, int mod = P){
     return res;
 }
 
+
 mt19937_64 rng(chrono::steady_clock::now().time_since_epoch().count());
 void solve(){
     string s1, s2; cin >> s1 >> s2;

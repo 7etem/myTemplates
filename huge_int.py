@@ -22,4 +22,6 @@ b = int(input())
 res = pow_mod(a, b, 10)
 sys.stdout.write(str(res))
 
+# O TakTik 2.0
+
 

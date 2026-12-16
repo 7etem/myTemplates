@@ -19,6 +19,7 @@ struct custom_hash {
 
 
 void radix_sort(vector<int>& a) {
+    // get rid of #define int long long to make it faster
     using U = make_unsigned_t<int>;
     const int n = a.size();
     if (n < 300) { sort(a.begin(), a.end()); return; }   // small input: std::sort is faster

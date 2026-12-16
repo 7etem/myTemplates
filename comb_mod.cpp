@@ -22,6 +22,7 @@ int mod_pow(int a, int b){
     return res;
 }
 
+
 void init_fact(){
     fact[0] = 1;
     for (int i = 1; i < limit; i++){
